@@ -1,0 +1,42 @@
+// ~/.config/fastfetch/config.jsonc
+// See https://github.com/fastfetch-cli/fastfetch/wiki/Configuration for more details
+// See *.jsonc in https://github.com/fastfetch-cli/fastfetch/tree/dev/presets/examples for more examples
+{
+	"$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+	"logo": {
+		"source": "~/Pictures/wallpaper/ziegler.png",
+		"type": "kitty",
+		"height": 12,
+		"padding": {
+			"top": 1
+		}
+	},
+	"display": {
+		"percent": { "type": 9 }, // colored percent number
+		"separator": "  ",
+		"color": {
+			"keys": "#C84830"
+		}
+	},
+	"modules": [
+		{
+			"type": "title",
+			"color": {
+				"at": "#5E4E28",
+				"host": "#F0B030",
+				"user": "#FFD700"
+			}
+		},
+		{ "type": "separator", "string": "─" },
+		{ "type": "os", "key": "󰌽" },
+		{ "type": "kernel", "key": "󱗜" },
+		{ "type": "packages", "key": "󰏓" },
+		{ "type": "shell", "key": "" },
+		{ "type": "wm", "key": "" },
+		{ "type": "theme", "key": "" },
+		{ "type": "terminal", "key": "" },
+		{ "type": "memory", "key": "󰍛" },
+		"break",
+		{ "type": "colors", "symbol": "ring" }
+	]
+}
